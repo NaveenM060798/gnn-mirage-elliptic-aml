@@ -1,0 +1,9 @@
+{
+  "nodes": 203769,
+  "edges_total": 234355,
+  "timesteps": 49,
+  "inter_timestep_edges": 0,
+  "edges_crossing_t34_cutoff": 0,
+  "source": "git-disl/EllipticPlusPlus (txs_edgelist.csv identical to Weber et al. elliptic_txs_edgelist.csv)",
+  "verification_date_utc": "2026-11-29"
+}
